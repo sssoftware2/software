@@ -73,12 +73,18 @@
         }
 
         /* Glassmorphism */
-        .glass-dark {
+        /* .glass-dark {
             background: rgba(7, 20, 64, 0.65);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.08);
-        }
+        } */
+        .glass-dark {
+    background: rgba(7, 20, 64, 0.20);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
 
         /* Glowing Card Border on Hover */
         .glow-card {
@@ -178,11 +184,13 @@
         <source src="hero-bg.mp4" type="video/mp4">
     </video>
     <!-- Dark Navy Overlay (taaki text saaf dikhe) -->
-    <div class="absolute inset-0 bg-gradient-to-b from-navy-900/70 via-navy-900/60 to-navy-900/95"></div>
+    <!-- <div class="absolute inset-0 bg-gradient-to-b from-navy-900/70 via-navy-900/60 to-navy-900/95"></div> -->
+    <!-- Halka Overlay (sirf text readable rakhne ke liye) -->
+<div class="absolute inset-0 bg-black/15"></div>
 </div>
         <!-- Glowing Background Orbs -->
-        <div class="absolute top-10 left-[-10%] w-96 h-96 bg-blue-600/25 rounded-full blur-[120px] pointer-events-none animate-pulse-slow"></div>
-        <div class="absolute bottom-10 right-[-10%] w-[28rem] h-[28rem] bg-purple-600/25 rounded-full blur-[120px] pointer-events-none animate-pulse-slow" style="animation-delay: 2s;"></div>
+        <!-- <div class="absolute top-10 left-[-10%] w-96 h-96 bg-blue-600/25 rounded-full blur-[120px] pointer-events-none animate-pulse-slow"></div>
+        <div class="absolute bottom-10 right-[-10%] w-[28rem] h-[28rem] bg-purple-600/25 rounded-full blur-[120px] pointer-events-none animate-pulse-slow" style="animation-delay: 2s;"></div> -->
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
